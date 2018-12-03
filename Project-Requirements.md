@@ -1,3 +1,5 @@
 # Requirements and Specifications
+## List of Requirements
 
-The table below consists of functional and non-functional requirements for every role in the group project. The Moscow technique is used to prioritise requirements as it permits the ability to allocate certain resources to each category, while eliminating certain requirements in the “won’t” category.  
+The table below consist of functional and non-functional requirements for every roll in the group project. Moscow technique is used to priorities requirements as it permits the ability to allocate a particular resource to each category while eliminating specific requirements in the won't category.  
+
