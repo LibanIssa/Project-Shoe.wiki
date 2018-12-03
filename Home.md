@@ -1,1 +1,29 @@
-test
+# Artefact Concept and Vision
+## Vision and Motivation Behind the Artefact
+The intended artefact is a two-dimensional PC game in the platformer genre. The artefact will be used to promote a line of trainers. The motivation of the company selling the trainers stems from the fact that people do not exercise enough and those who do either can’t afford high quality trainers or often use the wrong shoe type for the activity they are participating in. Therefore, the motivation and main purpose of the artefact is to sell the product in addition to informing users of the benefits of exercise, demonstrating and highlighting the differences of each shoe type as well as the advantages and target activity of each.
+
+### Types of Shoes
+The game will inform the user of the differences between each shoe type sold by the company. The shoe types consist of the following:
+•	Running Shoes
+These shoes are best used for long-distance running. Textiles material is used for the upper layer of the shoe as it’s versatile in design and style. This material possesses a physical property, which provides foot support in addition to temperature control. Additionally, the outside layer is water-resistant, allowing for running in any weather. The inside of the shoe is made of wool fabric which provides comfort.
+•	Hiking Shoes
+This type of shoes was specially designed for hiking on various types of terrain such as mountains or dirt. The spikes on the sole of the shoes provide extra grip for safety and more effortless hiking. The upper of the shoe is made of premium quality rubber making the shoe completely water resistant.
+•	Jumping Shoes
+These shoes were carefully tailored for jumping. The larger heel of the shoe contains a gel padding which provides spring to each step. The soles of the shoe are made of thin rubber, making the shoe lightweight for easier manoeuvring. Additionally, the soles have extra non-slip grip added for safety, quick pivots, starts and stops.
+•	Lifestyle Shoes
+This supremely minimal trainer uses a simple, yet elegant design with streamline breathability. It incorporates a synthetic sole which helps provide impact protection every step of the way, while the out-sole allows for grippy traction.
+
+## The Artefact as a Means to Achieve the Vision
+The main target audience are people who are, or want to be, more physically active, however, by making the artefact a game the target audience is extended to gamers, who are not typically very physically active but may still be interested in the product because it is introduced within the context of a game. Furthermore, the artefact targets two very well-established industries: games and shoes, which enhances the success rate of the artefact.  Having the advertisement be in the form of a game would also increase memorability as users are interacting with it themselves.
+
+The story of the game suggests that the main character, Aya, controlled by the player, is being chased by mutated giant junk food with human limbs, which is trying to force her to eat it. The player, in an attempt to get away, must run to a military convoy vehicle, overcoming various obstacles along the way. If the player is too slow and gets hit by the enemy, the player will lose a life and re-generate either at the last checkpoint or at the start of the game. Lastly, the first 500 players who complete the game will be awarded an exclusive code which they can use to get a discount on any of the trainers featured in the game.
+
+### Informing the User of the Benefits of Exercise
+In the game, the player is being chased by junk food. The junk food in this case symbolises an unhealthy lifestyle, which the character is actively trying to avoid by running away. 
+Throughout gameplay, the user will have the option of collecting pickups to do some exercises such as push-ups, sit-ups, stretching. Though these activities take time, therefore give the enemy time to get closer to the player, they offer unique boosts, helping the player overcome obstacles more efficiently. This mechanic highlights the fact that in real life, though exercise may take time, it provides benefits to one’s health.
+
+### Informing the User of the Different Shoe Types
+During the tutorial section of the gameplay, the player will need to collect a pair of shoes of each shoe type in order to progress to the first level. To collect a pair of shoes the player must come to the shoes and click. Once the player is at a certain distance from the shoes, text will appear on the screen for them to read. This text will contain all the information about the shoe type, including, but not limited to, its advantages and target activity. 
+
+### Highlighting the Advantages and Target Activity of Each Shoe Type
+Once the player has collected a pair of each type of shoe, they progress to level one. Level one challenges the player with different types of obstacles. Each shoe type provides unique benefits to overcome a specific obstacle. The player will start the level in running shoes. These will make the player run faster, therefore getting further away from the enemy and completing the level quicker. However, when the player encounters an obstacle it would be best for them to switch to the shoe type that is best suited for the activity that is required to overcome the obstacle. For example, when the player is faced with a mountain it would be best if they switched to hiking shoes as they provide a boost, making hiking easier. Jumping shoes make it easier for the player to overcome gaps and lifestyle shoes should be used by the player in the areas of a city as they will attract people who will then act as a shield between the player and the enemy. These obstacles highlight that each shoe type has specific advantages and should be used during certain activities.
