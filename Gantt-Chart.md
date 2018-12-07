@@ -24,3 +24,5 @@ The designers and artists will focus on creating the final assets for the game: 
 ## Designers
 Once the menu screens and UI are implemented within the game, the designers will use unity to place the menu assets into the correct scenes and make sure the buttons work correctly and take the user to the correct scenes. Additionally, the designers will work on the GUI, making sure all the assets are implemented such as the health and stamina bars.
 
+By Luke
+
