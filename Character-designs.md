@@ -7,3 +7,5 @@
 # Enemy Design
 <a href="http://tinypic.com?ref=2gvoml1" target="_blank"><img src="http://i65.tinypic.com/2gvoml1.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 <a href="http://tinypic.com?ref=jadypy" target="_blank"><img src="http://i67.tinypic.com/jadypy.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+
+By Liban Issa
