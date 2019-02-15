@@ -1,1 +1,1 @@
-as
+<a href="http://tinypic.com?ref=2nvseo" target="_blank"><img src="http://i64.tinypic.com/2nvseo.png" border="0" alt="Image and video hosting by TinyPic"></a>
